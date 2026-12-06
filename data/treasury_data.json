@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 16:54 UTC",
+  "last_updated": "2026-12-06 16:53 UTC",
   "source": "CoinGecko Public API \u2014 /api/v3/companies/public_treasury/bitcoin",
   "total_companies": 15,
   "companies": [
@@ -7,91 +7,91 @@
       "name": "MicroStrategy",
       "ticker": "MSTR",
       "btc": 852500,
-      "usd_value": 36607887721
+      "usd_value": 39732647160
     },
     {
       "name": "Metaplanet",
       "ticker": "3350",
       "btc": 44000,
-      "usd_value": 1889439366
+      "usd_value": 2050717273
     },
     {
       "name": "Twenty One Capital",
       "ticker": "XXI",
       "btc": 43514,
-      "usd_value": 1868569650
+      "usd_value": 2028066168
     },
     {
       "name": "Strive",
       "ticker": "ASST",
       "btc": 43452,
-      "usd_value": 1865907258
+      "usd_value": 2025176521
     },
     {
       "name": "Bitcoin Standard Treasury Company",
       "ticker": "CEPO",
       "btc": 30021,
-      "usd_value": 1289155891
+      "usd_value": 1399195074
     },
     {
       "name": "Bullish",
       "ticker": "BLSH",
       "btc": 23800,
-      "usd_value": 1022014930
+      "usd_value": 1109251616
     },
     {
       "name": "Galaxy Digital Holdings Ltd",
       "ticker": "GLXY",
       "btc": 21084,
-      "usd_value": 905384991
+      "usd_value": 982666431
     },
     {
       "name": "Marathon",
       "ticker": "MARA",
       "btc": 20415,
-      "usd_value": 876656924
+      "usd_value": 951486207
     },
     {
       "name": "Space Exploration Technologies Corp.",
       "ticker": "SPCX",
       "btc": 18712,
-      "usd_value": 803527032
+      "usd_value": 872114127
     },
     {
       "name": "Coinbase",
       "ticker": "COIN",
       "btc": 17954,
-      "usd_value": 770977145
+      "usd_value": 836785862
     },
     {
       "name": "Hut 8 Mining Corp",
       "ticker": "HUT",
       "btc": 13696,
-      "usd_value": 588130945
+      "usd_value": 638332358
     },
     {
       "name": "CleanSpark",
       "ticker": "CLSK",
       "btc": 13470,
-      "usd_value": 578426097
+      "usd_value": 627799129
     },
     {
       "name": "Tesla",
       "ticker": "TSLA",
       "btc": 11509,
-      "usd_value": 494217220
+      "usd_value": 536402388
     },
     {
       "name": "Trump Media & Technology Group Corp.",
       "ticker": "DJT",
       "btc": 9542,
-      "usd_value": 409757562
+      "usd_value": 444733462
     },
     {
       "name": "Block",
       "ticker": "XYZ",
       "btc": 9237,
-      "usd_value": 396653442
+      "usd_value": 430510806
     }
   ]
 }
