@@ -1,42 +1,27 @@
 {
-  "last_updated": "2026-12-21 17:42 UTC",
+  "last_updated": "2026-12-22 15:39 UTC",
   "source": "Farside Investors (via Cloudflare Worker proxy) + iShares extension",
   "latest": {
-    "date": "2026-12-18",
-    "ibit": 18.6,
-    "fbtc": 3.0,
-    "bitb": 0.0,
+    "date": "2026-12-21",
+    "ibit": -102.0,
+    "fbtc": -100.8,
+    "bitb": 1.0,
     "btco": 0.0,
     "ezbc": 0.0,
-    "brrr": 2.3,
-    "hodl": 1.9,
-    "btcw": -13.2,
+    "brrr": 0.0,
+    "hodl": 0.0,
+    "btcw": 0.0,
     "msbt": 0.0,
     "gbtc": 0.0,
-    "btc": 0.0,
-    "total": 12.6
+    "btc": 8.7,
+    "total": -216.6
   },
   "signal": "strong_outflow",
-  "net_7d": -1140.4,
-  "net_30d": -7040.4,
-  "direction": "inflow",
+  "net_7d": -1316.2,
+  "net_30d": -6845.1,
+  "direction": "outflow",
   "streak": 1,
   "history": [
-    {
-      "date": "2026-08-13",
-      "ibit": -5.7,
-      "fbtc": -55.1,
-      "bitb": -9.3,
-      "btco": -7.9,
-      "ezbc": 0.0,
-      "brrr": 0.0,
-      "hodl": 0.0,
-      "btcw": -4.0,
-      "msbt": 7.1,
-      "gbtc": -36.3,
-      "btc": 38.9,
-      "total": -131.1
-    },
     {
       "date": "2026-08-14",
       "ibit": -55.5,
@@ -1371,6 +1356,21 @@
       "gbtc": 0.0,
       "btc": 0.0,
       "total": 12.6
+    },
+    {
+      "date": "2026-12-21",
+      "ibit": -102.0,
+      "fbtc": -100.8,
+      "bitb": 1.0,
+      "btco": 0.0,
+      "ezbc": 0.0,
+      "brrr": 0.0,
+      "hodl": 0.0,
+      "btcw": 0.0,
+      "msbt": 0.0,
+      "gbtc": 0.0,
+      "btc": 8.7,
+      "total": -216.6
     }
   ]
 }
