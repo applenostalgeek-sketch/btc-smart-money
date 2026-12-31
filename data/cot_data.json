@@ -1,20 +1,12 @@
 {
-  "last_updated": "2026-12-30 15:53 UTC",
-  "report_date": "2026-12-21",
-  "signal": "short_heavy",
-  "signal_desc": "HF nets courts -5,273 contrats, ajoutent des shorts (-2,331)",
-  "inst_net": -5273,
-  "inst_net_change": -2331,
-  "hf_net": -5273,
+  "last_updated": "2026-12-31 16:06 UTC",
+  "report_date": "2026-12-28",
+  "signal": "covering_light",
+  "signal_desc": "HF nets courts -4,845 contrats, couvrent progressivement",
+  "inst_net": -4845,
+  "inst_net_change": 428,
+  "hf_net": -4845,
   "history": [
-    {
-      "date": "2025-01-07",
-      "inst_net": -21204,
-      "inst_long": 10244,
-      "inst_short": 705,
-      "hf_net": -21204,
-      "inst_net_change": 0
-    },
     {
       "date": "2025-01-14",
       "inst_net": -21336,
@@ -838,6 +830,14 @@
       "inst_short": 2066,
       "hf_net": -5273,
       "inst_net_change": -2331
+    },
+    {
+      "date": "2026-12-28",
+      "inst_net": -4845,
+      "inst_long": 4250,
+      "inst_short": 3012,
+      "hf_net": -4845,
+      "inst_net_change": 428
     }
   ],
   "source": "CFTC Traders in Financial Futures (TFF) \u2014 Official US Government Data",
